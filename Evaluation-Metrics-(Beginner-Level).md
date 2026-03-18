@@ -99,7 +99,7 @@ from sklearn.metrics import ConfusionMatrixDisplay
 
 ConfusionMatrixDisplay.from_predictions(y_true, y_pred) 
 ```
-🔷 6. Classification Report in Scikit-learn
+## 🔷 6. Classification Report in Scikit-learn
 
 This gives a complete summary of model performance.
 
@@ -126,7 +126,7 @@ Support (number of samples)
            1       1.00      0.67      0.80         3
 
     accuracy                           0.83         5
-🔁 Quick Summary Table
+## 🔁 Quick Summary Table
 
 <!--StartFragment--><html><head></head><body>
 Metric | Formula | Focus
